@@ -1,0 +1,17 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator{
+  border: 2px solid black;
+  /* max-width: 300px; */
+  width: 300px;
+  flex-shrink: 0;
+  height: auto;
+  padding: 10px;
+  border-radius:10px;
+}
+
